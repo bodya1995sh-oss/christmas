@@ -150,8 +150,8 @@
       padding: 0;
     }
     .card-scene.is-open .card-toggle-zone {
-      -webkit-transform: translate(-50%, -50%) translateZ(-2px);
-      transform: translate(-50%, -50%) translateZ(-2px);
+      -webkit-transform: translate(-50%, -50%) translateZ(12px);
+      transform: translate(-50%, -50%) translateZ(12px);
       z-index: 10;
     }
     .card-scene.is-open {
@@ -262,8 +262,8 @@
       padding: 0;
       cursor: pointer;
       z-index: 30;
-      -webkit-transform: translate(-50%, -50%) translateZ(16px) scale(1);
-      transform: translate(-50%, -50%) translateZ(16px) scale(1);
+      -webkit-transform: translate(-50%, -50%) translateZ(24px) scale(1);
+      transform: translate(-50%, -50%) translateZ(24px) scale(1);
       transform-origin: center center;
       pointer-events: none;
       opacity: 0;
@@ -279,27 +279,27 @@
     }
     .card-scene.is-open .gift-btn:hover {
       animation: none;
-      -webkit-transform: translate(-50%, -50%) translateZ(16px) scale(1.18);
-      transform: translate(-50%, -50%) translateZ(16px) scale(1.18);
+      -webkit-transform: translate(-50%, -50%) translateZ(24px) scale(1.18);
+      transform: translate(-50%, -50%) translateZ(24px) scale(1.18);
       filter:
         drop-shadow(0 8px 14px rgba(24, 12, 4, 0.65))
         drop-shadow(0 0 20px rgba(255, 232, 160, 0.95));
     }
     .card-scene.is-open .gift-btn:active {
-      -webkit-transform: translate(-50%, -50%) translateZ(16px) scale(1.02);
-      transform: translate(-50%, -50%) translateZ(16px) scale(1.02);
+      -webkit-transform: translate(-50%, -50%) translateZ(24px) scale(1.02);
+      transform: translate(-50%, -50%) translateZ(24px) scale(1.02);
     }
     @keyframes giftPulse {
       0%, 100% {
-        -webkit-transform: translate(-50%, -50%) translateZ(16px) scale(0.96);
-        transform: translate(-50%, -50%) translateZ(16px) scale(0.96);
+        -webkit-transform: translate(-50%, -50%) translateZ(24px) scale(0.96);
+        transform: translate(-50%, -50%) translateZ(24px) scale(0.96);
         filter:
           drop-shadow(0 5px 9px rgba(24, 12, 4, 0.52))
           drop-shadow(0 0 8px rgba(255, 220, 125, 0.45));
       }
       50% {
-        -webkit-transform: translate(-50%, -50%) translateZ(16px) scale(1.14);
-        transform: translate(-50%, -50%) translateZ(16px) scale(1.14);
+        -webkit-transform: translate(-50%, -50%) translateZ(24px) scale(1.14);
+        transform: translate(-50%, -50%) translateZ(24px) scale(1.14);
         filter:
           drop-shadow(0 9px 15px rgba(24, 12, 4, 0.62))
           drop-shadow(0 0 20px rgba(255, 232, 152, 0.92));
@@ -354,11 +354,11 @@
       animation: giftPop 0.52s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     }
     @keyframes giftPop {
-      0% { -webkit-transform: translate(-50%, -50%) translateZ(16px) scale(1.04) rotate(0deg); transform: translate(-50%, -50%) translateZ(16px) scale(1.04) rotate(0deg); }
-      25% { -webkit-transform: translate(-50%, -50%) translateZ(16px) scale(0.88) rotate(-6deg); transform: translate(-50%, -50%) translateZ(16px) scale(0.88) rotate(-6deg); }
-      55% { -webkit-transform: translate(-50%, -50%) translateZ(16px) scale(1.32) rotate(5deg); transform: translate(-50%, -50%) translateZ(16px) scale(1.32) rotate(5deg); }
-      80% { -webkit-transform: translate(-50%, -50%) translateZ(16px) scale(1.18) rotate(-2deg); transform: translate(-50%, -50%) translateZ(16px) scale(1.18) rotate(-2deg); }
-      100% { -webkit-transform: translate(-50%, -50%) translateZ(16px) scale(1.08) rotate(0deg); transform: translate(-50%, -50%) translateZ(16px) scale(1.08) rotate(0deg); }
+      0% { -webkit-transform: translate(-50%, -50%) translateZ(24px) scale(1.04) rotate(0deg); transform: translate(-50%, -50%) translateZ(24px) scale(1.04) rotate(0deg); }
+      25% { -webkit-transform: translate(-50%, -50%) translateZ(24px) scale(0.88) rotate(-6deg); transform: translate(-50%, -50%) translateZ(24px) scale(0.88) rotate(-6deg); }
+      55% { -webkit-transform: translate(-50%, -50%) translateZ(24px) scale(1.32) rotate(5deg); transform: translate(-50%, -50%) translateZ(24px) scale(1.32) rotate(5deg); }
+      80% { -webkit-transform: translate(-50%, -50%) translateZ(24px) scale(1.18) rotate(-2deg); transform: translate(-50%, -50%) translateZ(24px) scale(1.18) rotate(-2deg); }
+      100% { -webkit-transform: translate(-50%, -50%) translateZ(24px) scale(1.08) rotate(0deg); transform: translate(-50%, -50%) translateZ(24px) scale(1.08) rotate(0deg); }
     }
 
     /* Inner shadow along center seam while opening */
@@ -406,10 +406,12 @@
     .card-scene.is-open .flap-left {
       -webkit-transform: rotateY(-162deg) translateZ(2px);
       transform: rotateY(-162deg) translateZ(2px);
+      pointer-events: none;
     }
     .card-scene.is-open .flap-right {
       -webkit-transform: rotateY(162deg) translateZ(6px);
       transform: rotateY(162deg) translateZ(6px);
+      pointer-events: none;
     }
 
     .flap-face {
